@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm remove:*)",
+      "Bash(npm install:*)",
+      "Bash(bun x:*)",
+      "WebFetch(domain:community.cesium.com)",
+      "Bash(bun remove:*)",
+      "Bash(bun run:*)",
+      "Bash(ls /Users/mah/Ballon/src/BalloonWare/flight-simulators/vue-vite-cesium-tailwind-mah/.env*)"
+    ]
+  }
+}
