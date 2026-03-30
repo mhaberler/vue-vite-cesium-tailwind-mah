@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+/* In v4, you add theme overrides directly in CSS
+   instead of a JS config file:
+*/
+@theme {
+  --color-cesium-blue: #303336;
+}
